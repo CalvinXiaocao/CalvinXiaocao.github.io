@@ -1,0 +1,36 @@
+/* Translucent colour lives behind the greeting and the cake. */
+.garden{background:radial-gradient(ellipse at 72% 35%,#fff8e9 0,transparent 38%),radial-gradient(ellipse at 12% 22%,#dbcef5 0,transparent 54%),linear-gradient(145deg,#e9def4,#f3e9f2 52%,#dce9f5)}
+.pearl-lights{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.pearl-light{position:absolute;inset:-18%;will-change:transform;opacity:.55;filter:blur(28px);background:radial-gradient(ellipse at 8% 30%,#b9b0ee99,transparent 43%),radial-gradient(ellipse at 84% 78%,#f3b4ce85,transparent 41%);animation:pearl-drift 26s ease-in-out infinite alternate}
+.pearl-light:nth-child(2){opacity:.5;background:radial-gradient(ellipse at 20% 90%,#b5dbeab0,transparent 40%),radial-gradient(ellipse at 92% 16%,#ffd3b999,transparent 38%);animation-duration:32s;animation-delay:-12s;animation-direction:alternate-reverse}
+.pearl-light:nth-child(3){inset:12% -28%;opacity:.28;background:conic-gradient(from 190deg at 60% 55%,transparent 0deg,#a0cfe299 40deg,transparent 85deg,#e7b2df99 140deg,transparent 200deg,#fbdaac99 250deg,transparent 300deg);filter:blur(40px);animation:pearl-turn 45s ease-in-out infinite alternate}
+.pearl-drops{position:absolute;inset:0;pointer-events:none;z-index:2}
+.pearl-drop{position:absolute;left:var(--x);top:var(--y);width:var(--size);aspect-ratio:1;border-radius:50%;opacity:.48;background:radial-gradient(circle at 28% 22%,#ffffffd9,transparent 25%),radial-gradient(circle at 70% 75%,#dfb5dd65,transparent 67%),linear-gradient(135deg,#c7e5ed55,#f7dbe422);border:1px solid #ffffffa6;box-shadow:inset -2px -2px 6px #cdb6e04d,0 0 16px #ffffff40;animation:pearl-bob var(--duration) ease-in-out infinite alternate;animation-delay:var(--delay)}
+.pearl-drop:nth-child(1){--x:7%;--y:25%;--size:22px;--duration:11s;--delay:-3s}.pearl-drop:nth-child(2){--x:91%;--y:29%;--size:16px;--duration:14s;--delay:-9s}.pearl-drop:nth-child(3){--x:13%;--y:71%;--size:13px;--duration:13s;--delay:-5s}.pearl-drop:nth-child(4){--x:85%;--y:76%;--size:27px;--duration:16s;--delay:-11s}.pearl-drop:nth-child(5){--x:48%;--y:12%;--size:9px;--duration:10s;--delay:-6s}
+.garden-border{border-color:#fff9;box-shadow:inset 0 0 18px #ffffff28}
+h1>span{background:linear-gradient(110deg,#94659e,#746ba2 55%,#a76f92);background-clip:text;-webkit-background-clip:text;color:transparent}h1 .title-period{color:#b29a73}
+.moon-halo{background:radial-gradient(ellipse at 46% 35%,#fff9e9b3 0%,#fff2df66 23%,#fff2df00 57%),radial-gradient(ellipse at 73% 59%,#efb9df59 0%,#efb9df00 55%),radial-gradient(ellipse at 28% 71%,#c4e4f052 0%,#c4e4f000 48%);opacity:.85}
+.wish-button{background:linear-gradient(115deg,#86639f,#9d7aaf 52%,#ad7f9f);box-shadow:0 9px 28px #9865ae30,inset 0 1px 0 #ffe9f370}
+
+@keyframes pearl-drift{from{transform:translate(-2%,-2%) rotate(-4deg) scale(1)}to{transform:translate(4%,3%) rotate(5deg) scale(1.08)}}
+@keyframes pearl-turn{from{transform:rotate(-12deg)}to{transform:rotate(32deg)}}
+@keyframes pearl-bob{to{transform:translate(8px,-20px)}}
+@media(max-width:700px){.pearl-light{filter:blur(20px)}.pearl-drop{scale:.75}.pearl-drop:nth-child(3){left:4%}.pearl-drop:nth-child(4){left:91%}}
+/* A brighter birthday palette, with the central greeting kept readable. */
+.garden{background:radial-gradient(ellipse at 70% 36%,#fff6e8 0,transparent 38%),linear-gradient(135deg,#d6c4fa,#f5d9ea 48%,#c5e5f4)}
+.pearl-light{opacity:.85;filter:none;background:radial-gradient(ellipse at 8% 30%,#a995f0b0,transparent 46%),radial-gradient(ellipse at 84% 78%,#f394c4a6,transparent 46%);animation-duration:18s}
+.pearl-light:nth-child(2){opacity:.75;background:radial-gradient(ellipse at 20% 90%,#82d4e9a0,transparent 44%),radial-gradient(ellipse at 92% 16%,#ffce99a0,transparent 42%);animation-duration:23s}
+.pearl-light:nth-child(3){opacity:.4;filter:blur(18px);animation-duration:30s}
+.pearl-drop{opacity:.7;box-shadow:inset -2px -2px 6px #c7a4e075,0 0 18px #ffffff70}
+.party-ribbons{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}.party-ribbon{position:absolute;top:12%;width:clamp(65px,8vw,140px);height:60%;opacity:.7;transform-origin:50% 0;animation:ribbon-party 8s ease-in-out infinite alternate}.ribbon-left{left:0;rotate:-7deg}.ribbon-right{right:0;scale:-1 1;rotate:7deg;animation-delay:-4s}
+.botanical{opacity:.48;color:#9580bb}.botanical .flower{fill:#fae4f3;stroke:#be89c3}.botanical .leaf{fill:#74b6ba;opacity:.55}.botanical-right .flower{fill:#d9e9ff;stroke:#9b97cf}.botanical-center .flower{fill:#ffe7c1;stroke:#dcb375}
+h1>span{background-image:linear-gradient(110deg,#ad4f9c,#7456ba 52%,#458eaf)}
+.wish-button{background:linear-gradient(115deg,#9460b9,#b361a7 55%,#c881a4);border-color:#a65da9;box-shadow:0 9px 26px #aa5eae40,inset 0 1px 0 #ffe9f390}
+#party-effects{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
+.garden::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;background:radial-gradient(ellipse at 12% 32%,#e2a3fb70,transparent 45%),radial-gradient(ellipse at 90% 66%,#ffb3d985,transparent 46%),radial-gradient(ellipse at 50% 90%,#91dff075,transparent 48%);transition:opacity 1.5s}
+.garden.celebrating::after{opacity:1}.celebrating .party-ribbon{opacity:.95}.garden.celebrating .botanical{opacity:.85}
+.celebrating .moon-halo{animation:birthday-bloom 3s ease-out both}.celebrating .stage-star{color:#e5a340;text-shadow:0 0 20px #fff0a6}
+@keyframes ribbon-party{to{transform:rotate(5deg) translateY(9px)}}
+@keyframes birthday-bloom{0%{transform:scale(1);opacity:.85}35%{transform:scale(1.08);opacity:1}100%{transform:scale(1.03);opacity:.9}}
+@media(max-width:700px){.party-ribbon{width:48px;height:47%;top:19%;opacity:.55}.ribbon-left{left:-14px}.ribbon-right{right:-14px}.pearl-light{filter:none}.botanical{opacity:.4}}
+@media(prefers-reduced-motion:reduce){.pearl-light,.pearl-drop,.celebrating .moon-halo,.party-ribbon{animation:none!important;will-change:auto}}
